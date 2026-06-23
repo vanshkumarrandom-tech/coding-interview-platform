@@ -1,0 +1,178 @@
+.profile-page { padding-top: calc(var(--nav-height) + 40px); padding-bottom: 60px; }
+
+.profile-hero {
+  padding: 28px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+}
+
+.profile-hero__main { display: flex; align-items: center; gap: 20px; }
+
+.profile-avatar {
+  width: 80px; height: 80px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--blue-500), var(--purple-600));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: 800;
+  color: white;
+  font-family: var(--font-display);
+  flex-shrink: 0;
+}
+
+.profile-name {
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--gray-900);
+  letter-spacing: -0.02em;
+}
+
+.profile-handle { font-size: 14px; color: var(--gray-400); margin: 2px 0 10px; }
+
+.profile-tags { display: flex; align-items: center; gap: 8px; font-size: 14px; }
+
+.profile-hero__stats {
+  display: flex;
+  align-items: center;
+  gap: 0;
+}
+
+.profile-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 0 28px;
+}
+
+.profile-stat__value {
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--gray-900);
+  letter-spacing: -0.02em;
+}
+
+.profile-stat__label { font-size: 12px; color: var(--gray-400); font-weight: 500; white-space: nowrap; }
+
+.profile-stat-divider { width: 1px; height: 40px; background: var(--gray-200); }
+
+/* Layout */
+.profile-layout {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.profile-card { padding: 20px 24px; margin-bottom: 20px; }
+
+.profile-card__title {
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--gray-800);
+  margin-bottom: 16px;
+}
+
+/* Donut chart */
+.solved-donut { display: flex; justify-content: center; margin-bottom: 20px; }
+
+.donut-ring {
+  position: relative;
+  width: 120px; height: 120px;
+}
+
+.donut-ring svg { width: 100%; height: 100%; }
+
+.donut-center {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.donut-total { font-family: var(--font-display); font-size: 24px; font-weight: 800; color: var(--gray-900); line-height: 1; }
+.donut-label { font-size: 11px; color: var(--gray-400); }
+
+/* Solved rows */
+.solved-row { margin-bottom: 12px; }
+.solved-row__info { display: flex; justify-content: space-between; margin-bottom: 5px; }
+
+.solved-progress {
+  height: 5px;
+  background: var(--gray-100);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.solved-progress__fill { height: 100%; border-radius: 3px; transition: width 1s; }
+
+/* Skills */
+.skill-row { margin-bottom: 12px; }
+.skill-row__header { display: flex; justify-content: space-between; margin-bottom: 5px; }
+.skill-name { font-size: 13px; font-weight: 500; color: var(--gray-700); }
+.skill-count { font-size: 12px; font-family: var(--font-mono); color: var(--gray-400); }
+
+.skill-bar { height: 5px; background: var(--gray-100); border-radius: 3px; overflow: hidden; }
+.skill-bar__fill { height: 100%; background: linear-gradient(90deg, var(--blue-500), var(--purple-500)); border-radius: 3px; }
+
+/* Heatmap */
+.heatmap-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; }
+.heatmap-count { font-size: 13px; color: var(--gray-400); }
+
+.heatmap { overflow-x: auto; }
+
+.heatmap-grid {
+  display: flex;
+  gap: 3px;
+  min-width: max-content;
+}
+
+.heatmap-week { display: flex; flex-direction: column; gap: 3px; }
+
+.heatmap-cell {
+  width: 12px; height: 12px;
+  border-radius: 2px;
+  cursor: pointer;
+  transition: transform 0.1s;
+}
+.heatmap-cell:hover { transform: scale(1.3); }
+
+.heatmap-legend {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 10px;
+  font-size: 11px;
+  color: var(--gray-400);
+  justify-content: flex-end;
+}
+
+/* Submissions */
+.submission-status {
+  font-size: 13px;
+  font-weight: 500;
+}
+.submission-status.accepted { color: var(--green-600); }
+.submission-status.failed { color: var(--red-500); }
+
+@media (max-width: 1024px) {
+  .profile-layout { grid-template-columns: 1fr; }
+  .profile-hero { flex-direction: column; align-items: flex-start; }
+  .profile-hero__stats { flex-wrap: wrap; }
+}
+
+@media (max-width: 768px) {
+  .profile-stat { padding: 0 16px; }
+  .profile-stat__value { font-size: 18px; }
+}

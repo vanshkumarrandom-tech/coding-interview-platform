@@ -1,0 +1,128 @@
+.leaderboard-page { padding-top: calc(var(--nav-height) + 40px); padding-bottom: 60px; }
+
+.lb-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 40px;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.lb-title {
+  font-family: var(--font-display);
+  font-size: 32px;
+  font-weight: 800;
+  color: var(--gray-900);
+  letter-spacing: -0.02em;
+}
+
+.lb-subtitle { font-size: 15px; color: var(--gray-400); margin-top: 4px; }
+
+.lb-search { position: relative; }
+.lb-search svg { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); color: var(--gray-400); pointer-events: none; }
+.lb-search .input { padding-left: 38px; width: 250px; }
+
+/* Podium */
+.podium {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 16px;
+  margin-bottom: 40px;
+  padding: 24px 0;
+}
+
+.podium-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  width: 160px;
+}
+
+.podium-first { transform: translateY(-20px); }
+
+.podium-rank { font-size: 28px; }
+
+.podium-avatar {
+  width: 56px; height: 56px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  font-weight: 800;
+  color: white;
+  font-family: var(--font-display);
+  box-shadow: var(--shadow-md);
+}
+
+.podium-name { font-size: 14px; font-weight: 700; color: var(--gray-800); }
+.podium-country { font-size: 16px; }
+.podium-rating { font-family: var(--font-mono); font-size: 18px; font-weight: 800; color: var(--gray-900); }
+.podium-badge { font-size: 12px; font-weight: 700; }
+
+.podium-base {
+  width: 100%;
+  border-radius: 8px 8px 0 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 13px;
+  color: var(--gray-500);
+  margin-top: 8px;
+}
+
+/* Table rows */
+.lb-top-row td { background: var(--blue-50); }
+[data-theme="dark"] .lb-top-row td { background: rgba(59,130,246,0.08); }
+
+.rank-cell { display: flex; align-items: center; }
+
+.user-cell { display: flex; align-items: center; gap: 10px; }
+.user-cell__avatar {
+  width: 34px; height: 34px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 700;
+  color: white;
+  flex-shrink: 0;
+}
+.user-cell__name { font-size: 14px; font-weight: 600; color: var(--gray-800); }
+.user-cell__country { font-size: 14px; }
+
+.rating-value {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.solved-cell { display: flex; flex-direction: column; gap: 4px; }
+.solved-num { font-family: var(--font-mono); font-size: 13px; font-weight: 600; color: var(--gray-700); }
+.solved-bar {
+  height: 3px;
+  background: var(--blue-500);
+  border-radius: 2px;
+  max-width: 80px;
+}
+
+.streak-cell { display: flex; align-items: center; gap: 4px; }
+.streak-num { font-family: var(--font-mono); font-size: 13px; font-weight: 600; color: var(--gray-700); }
+
+.lb-badge {
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .podium { display: none; }
+  .lb-search .input { width: 200px; }
+}

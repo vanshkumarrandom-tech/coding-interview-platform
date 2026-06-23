@@ -1,0 +1,187 @@
+.problems-page { padding-top: calc(var(--nav-height) + 40px); padding-bottom: 60px; }
+
+.problems-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.problems-title {
+  font-family: var(--font-display);
+  font-size: 32px;
+  font-weight: 800;
+  color: var(--gray-900);
+  letter-spacing: -0.02em;
+}
+
+.problems-subtitle { font-size: 15px; color: var(--gray-400); margin-top: 4px; }
+
+.problems-stats-mini {
+  display: flex;
+  gap: 24px;
+}
+
+.stat-mini {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.stat-mini span:first-child {
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.stat-mini span:last-child {
+  font-size: 12px;
+  color: var(--gray-400);
+  font-weight: 500;
+}
+
+/* Filters */
+.problems-filters {
+  padding: 16px 20px;
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.filter-search {
+  position: relative;
+  flex: 1;
+  min-width: 200px;
+  display: flex;
+  align-items: center;
+}
+
+.filter-search svg {
+  position: absolute;
+  left: 12px;
+  color: var(--gray-400);
+  pointer-events: none;
+}
+
+.filter-input { padding-left: 38px; }
+
+.filter-row {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.filter-row .input { width: auto; min-width: 130px; font-size: 13px; }
+
+/* Difficulty Pills */
+.difficulty-pills {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.diff-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  border: 1px solid var(--gray-200);
+  background: var(--white);
+  color: var(--gray-500);
+  transition: all var(--transition);
+}
+
+.diff-pill:hover { background: var(--gray-50); }
+
+.diff-pill.active.all { color: var(--blue-600); background: var(--blue-50); border-color: var(--blue-200); }
+.diff-pill.active.easy { color: var(--easy); background: var(--green-50); border-color: #bbf7d0; }
+.diff-pill.active.medium { color: var(--medium); background: var(--orange-50); border-color: #fed7aa; }
+.diff-pill.active.hard { color: var(--hard); background: var(--red-50); border-color: #fecaca; }
+
+.diff-pill__count {
+  background: var(--gray-100);
+  padding: 1px 6px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+/* Table */
+.problems-table { width: 100%; }
+
+.problem-table-link {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--gray-800);
+  text-decoration: none;
+  transition: color var(--transition);
+}
+.problem-table-link:hover { color: var(--blue-600); }
+
+.row-solved td:not(:first-child) { opacity: 0.7; }
+
+.solve-status {
+  width: 24px; height: 24px;
+  border-radius: 50%;
+  border: 2px solid var(--gray-200);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: transparent;
+  transition: all var(--transition);
+}
+.solve-status.solved {
+  background: var(--green-50);
+  border-color: var(--green-500);
+  color: var(--green-500);
+}
+
+/* Acceptance bar */
+.acceptance-cell { display: flex; align-items: center; gap: 8px; }
+.acceptance-bar { width: 60px; height: 4px; background: var(--gray-100); border-radius: 2px; overflow: hidden; }
+.acceptance-fill { height: 100%; border-radius: 2px; transition: width 0.3s; }
+
+/* Tags */
+.tags-cell { display: flex; gap: 4px; flex-wrap: wrap; }
+
+.tag-chip {
+  padding: 2px 8px;
+  background: var(--gray-100);
+  color: var(--gray-600);
+  border: 1px solid transparent;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all var(--transition);
+}
+.tag-chip:hover, .tag-chip.active { background: var(--blue-50); color: var(--blue-600); border-color: var(--blue-100); }
+
+.company-tag {
+  width: 24px; height: 24px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--blue-500), var(--purple-500));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 700;
+  color: white;
+}
+
+.problems-footer {
+  margin-top: 16px;
+  font-size: 13px;
+  color: var(--gray-400);
+  text-align: right;
+}
